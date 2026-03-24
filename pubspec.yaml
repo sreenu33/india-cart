@@ -1,0 +1,50 @@
+name: fake_store_app
+description: A complete Flutter application with Clean Architecture integrating with Fake Store API
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # State Management
+  get: ^4.6.6
+
+  # Networking
+  dio: ^5.4.3
+
+  # Local Storage
+  shared_preferences: ^2.2.3
+
+  # UI Components
+  shimmer: ^3.0.0
+  cached_network_image: ^3.4.1
+  flutter_staggered_grid_view: ^0.7.0
+
+  # Functional Programming
+  dartz: ^0.10.1
+
+  # Equatable for value equality
+  equatable: ^2.0.5
+
+  # Connectivity
+  connectivity_plus: ^6.0.3
+
+  # Intl for formatting
+  intl: ^0.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+  # Testing
+  mocktail: ^1.0.4
+
+flutter:
+  uses-material-design: true
